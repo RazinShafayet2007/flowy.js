@@ -1,0 +1,32 @@
+{
+  "name": "flowvibe",
+  "version": "1.0.1",
+  "description": "A simple JavaScript UI library for declarative DOM manipulation",
+  "type": "module",
+  "main": "dist/flowvibe.min.js",
+  "module": "dist/flowvibe.min.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node build.js",
+    "start": "node ./bin/flowvibe.js",
+    "test": "node ./tests/flowvibe.test.js"
+  },
+  "keywords": [
+    "javascript",
+    "ui",
+    "library",
+    "flowvibe"
+  ],
+  "author": "Razin Shafayet",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.25.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/flowvibe.git"
+  }
+}

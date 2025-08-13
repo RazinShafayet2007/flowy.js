@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Flowvibe Test</title>
+    <script src="../dist/flowvibe.min.js"></script>
+    <script src="../src/expose-globals.js"></script>
+    <script src="../src/flow-runner.js"></script>
+
+
+</head>
+
+<body>
+
+    <button id="btn">Click me</button>
+
+    <flow>
+        id("#btn").click(
+        bg("black"),
+        color("white"),
+        log("Button clicked!")
+        );
+    </flow>
+
+</body>
+
+</html>
